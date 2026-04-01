@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultra Cars</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(0,0,0,0.85);
+  z-index: 1000;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 100px 50px;
+  min-height: 100vh;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 55px;
+}
+
+.cars {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.car-card {
+  background: #222;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.car-card:hover {
+  transform: scale(1.05);
+}
+
+input, textarea {
+  width: 300px;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: white;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Ultra Cars</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div>
+    <h2>Drive the Future</h2>
+    <p>Performance. Luxury. Innovation.</p>
+  </div>
+</section>
+
+<section>
+  <h2 style="text-align:center;">Featured Models</h2>
+  <div class="cars">
+    <div class="car-card">
+      <h3>ZX Phantom</h3>
+      <p>Luxury meets performance.</p>
+    </div>
+    <div class="car-card">
+      <h3>Nova XR</h3>
+      <p>Speed redefined.</p>
+    </div>
+    <div class="car-card">
+      <h3>Vortex GT</h3>
+      <p>Pure driving thrill.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Founded by Arlo Vex and Lyra Quen, Ultra Cars is built on a passion for precision engineering and bold design.
+  </p>
+  <p>
+    Our team pushes the limits of automotive innovation to deliver vehicles that are not just driven — but experienced.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: hello@ultracars.example</p>
+  <p>Phone: +00 0000 0000</p>
+
+  <form>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Message"></textarea><br>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Ultra Cars</p>
+</footer>
+
+</body>
+</html>
